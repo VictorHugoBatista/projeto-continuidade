@@ -1,0 +1,29 @@
+---
+/**
+ * Cabeçalho comum a todas as páginas de um módulo: kicker de versão,
+ * título, subtítulo, alternância de camada e link para o PDF original.
+ * Os dados vêm do índice de módulos — uma única fonte para as duas camadas.
+ */
+import AlternadorLeitura from "./AlternadorLeitura.astro";
+import { dadosModulo } from "../data/modulos";
+
+interface Props {
+  slug: string;
+  ativo: "didatico" | "integral";
+}
+
+const { slug, ativo } = Astro.props;
+const m = dadosModulo[slug];
+---
+
+{m ? (
+  <section class="hero">
+    <p class="kicker">Módulo {m.numero} · {m.versao}</p>
+    <h1>{m.titulo}</h1>
+    <p class="sub">{m.subtitulo}</p>
+    <AlternadorLeitura slug={slug} ativo={ativo} pdf={m.pdf} />
+    <p class="sub">{m.resumo}</p>
+  </section>
+) : (
+  <p class="kicker">Módulo não registrado em src/data/modulos.ts: {slug}</p>
+)}

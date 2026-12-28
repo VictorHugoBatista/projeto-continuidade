@@ -1,7 +1,7 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import Figura from "../../../components/infograficos/Figura.astro";
-import AlternadorLeitura from "../../../components/AlternadorLeitura.astro";
+import CabecalhoModulo from "../../../components/CabecalhoModulo.astro";
 import { marked } from "marked";
 import { modulo } from "../../../data/entropia-social";
 import TensaoIndividuoColetivo from "../../../components/infograficos/TensaoIndividuoColetivo.astro";
@@ -31,13 +31,7 @@ const integralUrl = `/modulos/${modulo.slug}/integral/`;
 ---
 
 <Base titulo={`${modulo.titulo} — Módulo ${modulo.numero}`} descricao={modulo.resumo} secao="modulos">
-  <section class="hero">
-    <p class="kicker">Módulo {modulo.numero} · {modulo.versao}</p>
-    <h1>{modulo.titulo}</h1>
-    <p class="sub">{modulo.subtitulo}</p>
-    <AlternadorLeitura slug={modulo.slug} ativo="didatico" pdf={modulo.pdf} />
-    <p class="sub">{modulo.resumo}</p>
-  </section>
+  <CabecalhoModulo slug={modulo.slug} ativo="didatico" />
 
   <section class="perguntas" id="pergunta-guia">
     <h2>Pergunta-guia do módulo</h2>

@@ -1,6 +1,7 @@
 ---
 import Base from "./Base.astro";
-import AlternadorLeitura from "../components/AlternadorLeitura.astro";
+import CabecalhoModulo from "../components/CabecalhoModulo.astro";
+import { dadosModulo } from "../data/modulos";
 
 interface Props {
   /** Slug do módulo, vindo do frontmatter do integral.md */
@@ -11,10 +12,15 @@ interface Props {
 
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { modulo, pdf } = fm;
+const dados = dadosModulo[modulo];
 ---
 
-<Base titulo="Texto integral — Projeto Continuidade" secao="modulos">
-  <AlternadorLeitura slug={modulo} ativo="integral" pdf={pdf} />
+<Base
+  titulo={`${dados?.titulo ?? modulo} — texto integral`}
+  descricao={dados?.resumo}
+  secao="modulos"
+>
+  <CabecalhoModulo slug={modulo} ativo="integral" />
   <article class="integral">
     <slot />
   </article>

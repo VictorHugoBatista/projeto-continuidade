@@ -46,3 +46,14 @@ export const projeto = {
   proposta:
     "Fundamentos para uma reflexão sobre manutenção, transformação e continuidade das civilizações — em módulos didáticos, com acesso sempre disponível ao texto integral de cada um.",
 };
+
+/**
+ * Índice dos dados didáticos por slug, para componentes que precisam dos
+ * metadados do módulo a partir do slug (ex.: cabeçalho do módulo).
+ * Ao criar um módulo novo, registre-o aqui também.
+ */
+import { modulo as entropiaSocial } from "./entropia-social";
+
+export const dadosModulo: Record<string, typeof entropiaSocial> = {
+  "entropia-social": entropiaSocial,
+};
