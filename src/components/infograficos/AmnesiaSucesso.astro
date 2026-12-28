@@ -1,0 +1,49 @@
+---
+// "O sucesso e o esquecimento da manutenção" (seção 2).
+---
+
+<svg viewBox="0 0 700 130" role="img" aria-label="Sequência da amnésia do sucesso: conquista, ameaça diminui, trabalho deixa de ser percebido, vigilância e investimento desaparecem, problemas antigos retornam">
+  <defs>
+    <marker id="seta-tempo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5c564e" />
+    </marker>
+  </defs>
+
+  <g class="no">
+    <rect x="10"  y="38" width="120" height="58" rx="8" />
+    <rect x="150" y="38" width="120" height="58" rx="8" />
+    <rect x="290" y="38" width="120" height="58" rx="8" />
+    <rect x="430" y="38" width="120" height="58" rx="8" />
+    <rect x="570" y="38" width="120" height="58" rx="8" class="critico" />
+    <text x="70"  y="62" text-anchor="middle">Conquista</text>
+    <text x="70"  y="78" text-anchor="middle" class="sub">a sociedade</text>
+    <text x="70"  y="91" text-anchor="middle" class="sub">se organiza</text>
+    <text x="210" y="62" text-anchor="middle">Ameaça diminui</text>
+    <text x="210" y="78" text-anchor="middle" class="sub">o risco parece</text>
+    <text x="210" y="91" text-anchor="middle" class="sub">distante</text>
+    <text x="350" y="62" text-anchor="middle">O trabalho deixa</text>
+    <text x="350" y="78" text-anchor="middle">de ser percebido</text>
+    <text x="350" y="91" text-anchor="middle" class="sub">a conquista parece natural</text>
+    <text x="490" y="62" text-anchor="middle">Vigilância e</text>
+    <text x="490" y="78" text-anchor="middle">investimento</text>
+    <text x="490" y="91" text-anchor="middle" class="sub">desaparecem</text>
+    <text x="630" y="62" text-anchor="middle">Problemas antigos</text>
+    <text x="630" y="78" text-anchor="middle">retornam</text>
+    <text x="630" y="91" text-anchor="middle" class="sub">o sucesso gerou amnésia</text>
+  </g>
+
+  <g stroke="#5c564e" stroke-width="1.5" marker-end="url(#seta-tempo)">
+    <line x1="132" y1="67" x2="144" y2="67" />
+    <line x1="272" y1="67" x2="284" y2="67" />
+    <line x1="412" y1="67" x2="424" y2="67" />
+    <line x1="552" y1="67" x2="564" y2="67" />
+  </g>
+
+  <style>
+    .no rect { fill: #e3f0ee; stroke: #0f766e; stroke-width: 1.5; }
+    .no rect.critico { fill: #f7ecdd; stroke: #b45309; }
+    .no text { font: 12.5px system-ui, sans-serif; fill: #0b544d; }
+    .no rect.critico + text, .no text { fill: #1c1a17; }
+    .no .sub { font-size: 10.5px; fill: #5c564e; }
+  </style>
+</svg>

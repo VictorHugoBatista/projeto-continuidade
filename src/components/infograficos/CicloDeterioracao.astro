@@ -1,0 +1,51 @@
+---
+// Ciclo de retroalimentação da deterioração (seção 2 do texto).
+---
+
+<svg viewBox="0 0 560 400" role="img" aria-label="Ciclo de deterioração: fiscalização enfraquecida leva a vantagens concentradas, que socializam custos, geram perda de confiança, reduzem participação e enfraquecem ainda mais a fiscalização">
+  <defs>
+    <marker id="seta-ambar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b45309" />
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#seta-ambar)" opacity="0.85">
+    <path d="M 317.5 74.9 A 145 145 0 0 1 401.6 136.0" />
+    <path d="M 424.8 207.4 A 145 145 0 0 1 392.7 306.3" />
+    <path d="M 332.0 350.4 A 145 145 0 0 1 228.0 350.4" />
+    <path d="M 167.3 306.3 A 145 145 0 0 1 144.8 207.4" />
+    <path d="M 158.4 136.0 A 145 145 0 0 1 242.5 74.9" />
+  </g>
+
+  <g class="no">
+    <rect x="215" y="50" width="130" height="44" rx="8" />
+    <text x="280" y="68" text-anchor="middle">Fiscalização</text>
+    <text x="280" y="84" text-anchor="middle">enfraquecida</text>
+
+    <rect x="352.9" y="148.2" width="130" height="44" rx="8" />
+    <text x="417.9" y="166.2" text-anchor="middle">Vantagens</text>
+    <text x="417.9" y="182.2" text-anchor="middle">concentradas</text>
+
+    <rect x="300.2" y="310.3" width="130" height="44" rx="8" />
+    <text x="365.2" y="328.3" text-anchor="middle">Custos</text>
+    <text x="365.2" y="344.3" text-anchor="middle">socializados</text>
+
+    <rect x="129.8" y="310.3" width="130" height="44" rx="8" />
+    <text x="194.8" y="328.3" text-anchor="middle">Perda de confiança</text>
+    <text x="194.8" y="344.3" text-anchor="middle">e participação</text>
+
+    <rect x="77.1" y="148.2" width="130" height="44" rx="8" />
+    <text x="142.1" y="166.2" text-anchor="middle">Fiscalização ainda</text>
+    <text x="142.1" y="182.2" text-anchor="middle">mais fraca</text>
+  </g>
+
+  <text x="280" y="212" text-anchor="middle" class="centro">o ciclo se reforça</text>
+  <text x="280" y="228" text-anchor="middle" class="centro-sub">sem mecanismos que o interrompam</text>
+
+  <style>
+    .no rect { fill: #f7ecdd; stroke: #b45309; stroke-width: 1.5; }
+    .no text { font: 12.5px system-ui, sans-serif; fill: #7c3a06; }
+    .centro { font: bold 13px system-ui, sans-serif; fill: #b45309; }
+    .centro-sub { font: 11px system-ui, sans-serif; fill: #5c564e; }
+  </style>
+</svg>

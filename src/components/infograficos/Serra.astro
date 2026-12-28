@@ -1,0 +1,47 @@
+---
+// Gráfico em serra: estabilidade atravessada por desgaste, crise,
+// reparação e reorganização. Metáfora nomeada na seção 2 do texto.
+---
+
+<svg viewBox="0 0 680 300" role="img" aria-label="Gráfico em serra: a linha de capacidade e estabilidade sobe, desgasta-se, despenca em crises e é reparada, repetindo o padrão ao longo do tempo">
+  <defs>
+    <marker id="serra-fim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5c564e" />
+    </marker>
+  </defs>
+
+  <!-- eixos -->
+  <line x1="40" y1="270" x2="650" y2="270" stroke="#5c564e" stroke-width="1.5" marker-end="url(#serra-fim)" />
+  <line x1="40" y1="270" x2="40" y2="40" stroke="#5c564e" stroke-width="1.5" marker-end="url(#serra-fim)" />
+  <text x="645" y="290" text-anchor="end" class="rot-eixo">tempo</text>
+  <text x="52" y="50" class="rot-eixo">capacidade e estabilidade</text>
+
+  <!-- linha principal (desgaste/crises) -->
+  <polyline
+    points="40,110 120,70 170,160 200,210 260,140 300,170 360,230 450,120 560,80 600,110"
+    fill="none" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- trechos de recuperação destacados -->
+  <polyline points="200,210 260,140" fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round" />
+  <polyline points="360,230 450,120 560,80" fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- continuação incerta -->
+  <line x1="600" y1="110" x2="640" y2="150" stroke="#b45309" stroke-width="2" stroke-dasharray="5 5" />
+
+  <!-- anotações -->
+  <g class="rot-ann">
+    <text x="120" y="56" text-anchor="middle">estabilidade</text>
+    <text x="168" y="180" text-anchor="end">desgaste</text>
+    <text x="200" y="228" text-anchor="middle">crise</text>
+    <text x="262" y="126" text-anchor="start">reparação</text>
+    <text x="360" y="248" text-anchor="middle">nova crise</text>
+    <text x="452" y="106" text-anchor="start">reorganização</text>
+    <text x="640" y="170" text-anchor="end" class="rot-incerta">recuperação nunca garantida</text>
+  </g>
+
+  <style>
+    .rot-eixo { font: 12px system-ui, sans-serif; fill: #5c564e; }
+    .rot-ann text { font: 12px system-ui, sans-serif; fill: #1c1a17; }
+    .rot-incerta { font-style: italic; fill: #b45309; }
+  </style>
+</svg>

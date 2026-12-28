@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/ModuloIntegral.astro
+layout: ../../../layouts/ModuloIntegral.astro
 modulo: entropia-social
 ---
 

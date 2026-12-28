@@ -1,0 +1,45 @@
+---
+// Ciclo de reforço positivo (seção 2 do texto): o mesmo princípio
+// de retroalimentação pode sustentar a recuperação.
+---
+
+<svg viewBox="0 0 560 400" role="img" aria-label="Ciclo virtuoso: serviços confiáveis aumentam a confiança, que amplia a participação, que melhora a fiscalização e a qualidade dos serviços">
+  <defs>
+    <marker id="seta-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0f766e" />
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#seta-teal)" opacity="0.85">
+    <path d="M 343.6 90.3 A 140 140 0 0 1 404.7 151.4" />
+    <path d="M 404.7 278.6 A 140 140 0 0 1 343.6 339.7" />
+    <path d="M 216.4 339.7 A 140 140 0 0 1 155.3 278.6" />
+    <path d="M 155.3 151.4 A 140 140 0 0 1 216.4 90.3" />
+  </g>
+
+  <g class="no">
+    <rect x="205" y="55" width="150" height="44" rx="8" />
+    <text x="280" y="81" text-anchor="middle">Serviços confiáveis</text>
+
+    <rect x="390" y="193" width="150" height="44" rx="8" />
+    <text x="465" y="219" text-anchor="middle">Confiança aumenta</text>
+
+    <rect x="205" y="333" width="150" height="44" rx="8" />
+    <text x="280" y="351" text-anchor="middle">Participação e</text>
+    <text x="280" y="367" text-anchor="middle">cumprimento de regras</text>
+
+    <rect x="20" y="193" width="150" height="44" rx="8" />
+    <text x="95" y="211" text-anchor="middle">Fiscalização e</text>
+    <text x="95" y="227" text-anchor="middle">serviços melhoram</text>
+  </g>
+
+  <text x="280" y="212" text-anchor="middle" class="centro">ciclo de recuperação</text>
+  <text x="280" y="228" text-anchor="middle" class="centro-sub">o mesmo princípio, em direção oposta</text>
+
+  <style>
+    .no rect { fill: #e3f0ee; stroke: #0f766e; stroke-width: 1.5; }
+    .no text { font: 12.5px system-ui, sans-serif; fill: #0b544d; }
+    .centro { font: bold 13px system-ui, sans-serif; fill: #0f766e; }
+    .centro-sub { font: 11px system-ui, sans-serif; fill: #5c564e; }
+  </style>
+</svg>

@@ -1,0 +1,49 @@
+---
+// Quatro operações de manutenção (seção 3 do texto).
+---
+
+<div class="ops" role="img" aria-label="Quatro operações de manutenção: preservar, reparar, transformar e eliminar">
+  <div class="op" style="--cor: #0f766e; --fundo: #e3f0ee;">
+    <span class="op-nome">Preservar</span>
+    <p>Sustenta capacidades que continuam necessárias e legítimas.</p>
+    <small>Não é conservar por hábito.</small>
+  </div>
+  <div class="op" style="--cor: #2f8578; --fundo: #e9f2ef;">
+    <span class="op-nome">Reparar</span>
+    <p>Corrige falhas sem substituir toda a estrutura.</p>
+    <small>Exige diagnóstico, não paliativo.</small>
+  </div>
+  <div class="op" style="--cor: #b45309; --fundo: #f7ecdd;">
+    <span class="op-nome">Transformar</span>
+    <p>Altera regras, distribuição de poder ou organização para responder a novas condições.</p>
+    <small>A mudança também é manutenção.</small>
+  </div>
+  <div class="op" style="--cor: #8a2f0d; --fundo: #f6e4de;">
+    <span class="op-nome">Eliminar</span>
+    <p>Remove estruturas que produzem danos persistentes e não podem ser legitimamente corrigidas.</p>
+    <small>O critério é a função, não a idade.</small>
+  </div>
+</div>
+
+<style>
+  .ops {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 0.9rem;
+  }
+  .op {
+    border: 1px solid var(--linha);
+    border-top: 3px solid var(--cor);
+    background: #fff;
+    border-radius: 8px;
+    padding: 0.9rem 1rem 0.8rem;
+  }
+  .op-nome {
+    font: 700 0.95rem var(--sans);
+    color: var(--cor);
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+  .op p { font: 0.88rem/1.5 var(--sans); margin: 0 0 0.5rem; }
+  .op small { font: italic 0.8rem var(--sans); color: var(--tinta-fraca); }
+</style>

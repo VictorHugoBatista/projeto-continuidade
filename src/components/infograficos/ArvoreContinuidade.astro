@@ -1,0 +1,74 @@
+---
+// Analogia da árvore (seção 3), com a ressalva do próprio texto de que
+// sociedades não são organismos com vontade única.
+---
+
+<svg viewBox="0 0 560 380" role="img" aria-label="Árvore da continuidade: raízes, seiva, tronco, galhos, folhas e frutos, com o que é transitório e o que sustenta a continuidade">
+  <!-- solo -->
+  <line x1="50" y1="300" x2="510" y2="300" stroke="#a89a86" stroke-width="2" />
+  <line x1="50" y1="306" x2="510" y2="306" stroke="#d8cfbf" stroke-width="4" />
+
+  <!-- raízes -->
+  <g stroke="#7c5c34" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M280 300 C 250 315, 215 325, 185 338" />
+    <path d="M280 300 C 265 320, 250 332, 238 345" />
+    <path d="M280 300 C 295 320, 310 332, 322 345" />
+    <path d="M280 300 C 310 315, 345 325, 375 338" />
+  </g>
+
+  <!-- tronco e galhos -->
+  <g stroke="#7c5c34" fill="none" stroke-linecap="round">
+    <line x1="280" y1="300" x2="280" y2="150" stroke-width="22" />
+    <path d="M280 165 C 260 140, 245 125, 232 112" stroke-width="9" />
+    <path d="M280 165 C 300 140, 315 125, 328 112" stroke-width="9" />
+  </g>
+
+  <!-- copa -->
+  <g fill="#d9ebe8" stroke="#0f766e" stroke-width="1.5">
+    <circle cx="280" cy="88" r="52" />
+    <circle cx="228" cy="122" r="42" />
+    <circle cx="332" cy="122" r="42" />
+  </g>
+  <!-- frutos -->
+  <g fill="#b45309">
+    <circle cx="262" cy="70" r="5" />
+    <circle cx="300" cy="96" r="5" />
+    <circle cx="246" cy="112" r="5" />
+  </g>
+
+  <!-- anotações -->
+  <g class="ann">
+    <line x1="185" y1="338" x2="130" y2="352" stroke="#5c564e" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="126" y="349" text-anchor="end">Raízes</text>
+    <text x="126" y="363" text-anchor="end" class="sub">experiências acumuladas, conhecimento,</text>
+    <text x="126" y="376" text-anchor="end" class="sub">referências culturais</text>
+
+    <line x1="270" y1="225" x2="180" y2="225" stroke="#5c564e" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="176" y="222" text-anchor="end">Tronco</text>
+    <text x="176" y="236" text-anchor="end" class="sub">capacidades e instituições que</text>
+    <text x="176" y="249" text-anchor="end" class="sub">sustentam a vida coletiva</text>
+
+    <line x1="288" y1="240" x2="395" y2="252" stroke="#5c564e" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="399" y="249" text-anchor="start">Seiva</text>
+    <text x="399" y="263" text-anchor="start" class="sub">circulação de recursos, confiança</text>
+    <text x="399" y="276" text-anchor="start" class="sub">e conhecimento</text>
+
+    <line x1="328" y1="112" x2="420" y2="96" stroke="#5c564e" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="424" y="93" text-anchor="start">Galhos</text>
+    <text x="424" y="107" text-anchor="start" class="sub">formas políticas, econômicas</text>
+    <text x="424" y="120" text-anchor="start" class="sub">e sociais</text>
+
+    <line x1="300" y1="60" x2="420" y2="42" stroke="#5c564e" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="424" y="39" text-anchor="start">Folhas, flores, frutos</text>
+    <text x="424" y="53" text-anchor="start" class="sub">costumes, tecnologias e realizações</text>
+    <text x="424" y="66" text-anchor="start" class="sub">transitórias de cada época</text>
+  </g>
+
+  <text x="280" y="30" text-anchor="middle" class="aviso">A árvore sobrevive à perda de muitas folhas e flores — mas não ao anelamento do tronco ou à morte das raízes.</text>
+
+  <style>
+    .ann text { font: bold 12px system-ui, sans-serif; fill: #1c1a17; }
+    .ann .sub { font: 10.5px system-ui, sans-serif; fill: #5c564e; }
+    .aviso { font: italic 11.5px system-ui, sans-serif; fill: #b45309; }
+  </style>
+</svg>

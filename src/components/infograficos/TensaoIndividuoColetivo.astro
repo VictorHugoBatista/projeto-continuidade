@@ -1,0 +1,74 @@
+---
+// Tensão indivíduo × coletivo (seção 1).
+---
+
+<div class="tensao" role="img" aria-label="A individualidade e a coletividade em tensão permanente, disputando bens comuns">
+  <div class="lado">
+    <h3>Individualidade</h3>
+    <ul>
+      <li>autonomia</li>
+      <li>criatividade</li>
+      <li>competição</li>
+      <li>inovação</li>
+    </ul>
+  </div>
+  <div class="meio">
+    <span class="setas">⇄</span>
+    <span class="rotulo">tensão permanente</span>
+    <span class="rotulo sub">não se resolve de uma vez por todas</span>
+  </div>
+  <div class="lado">
+    <h3>Coletividade</h3>
+    <ul>
+      <li>proteção mútua</li>
+      <li>transmissão de conhecimento</li>
+      <li>realizações coletivas</li>
+    </ul>
+  </div>
+  <p class="bens">
+    <strong>Bens comuns em disputa:</strong> confiança, segurança, infraestrutura,
+    saúde pública, educação, ambiente e instituições legítimas.
+  </p>
+</div>
+
+<style>
+  .tensao {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 1rem;
+    align-items: center;
+  }
+  .lado {
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    background: #fff;
+    padding: 1rem 1.2rem;
+  }
+  .lado h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+  .lado ul { margin: 0; padding-left: 1.1rem; font: 0.9rem/1.7 var(--sans); color: var(--tinta-fraca); }
+  .lado:first-child h3 { color: var(--teal); }
+  .lado:last-of-type h3 { color: var(--ambar); }
+  .meio {
+    text-align: center;
+    font-family: var(--sans);
+    display: grid;
+    gap: 0.15rem;
+    padding: 0 0.25rem;
+  }
+  .setas { font-size: 1.6rem; color: var(--tinta); }
+  .rotulo { font-size: 0.78rem; font-weight: 700; color: var(--tinta); }
+  .rotulo.sub { font-weight: 400; font-size: 0.72rem; color: var(--tinta-fraca); }
+  .bens {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding-top: 0.9rem;
+    border-top: 1px dashed var(--linha);
+    font: 0.9rem/1.6 var(--sans);
+    color: var(--tinta-fraca);
+    text-align: center;
+  }
+  @media (max-width: 560px) {
+    .tensao { grid-template-columns: 1fr; }
+    .meio { padding: 0.4rem 0; }
+  }
+</style>

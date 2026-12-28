@@ -1,0 +1,38 @@
+---
+// Pêndulo político (seção 4): alternância não é autocorreção.
+---
+
+<svg viewBox="0 0 640 270" role="img" aria-label="Pêndulo político oscilando entre um excesso de um interesse e a reação oposta, que pode reparar o excesso ou criar outro">
+  <defs>
+    <marker id="ponto" viewBox="0 0 10 10" refX="4" refY="4" markerWidth="4" markerHeight="4">
+      <circle cx="4" cy="4" r="3" fill="#5c564e" />
+    </marker>
+  </defs>
+
+  <!-- arco do movimento -->
+  <path d="M 186 152 A 175 175 0 0 1 454 152" fill="none" stroke="#5c564e" stroke-width="1.5" stroke-dasharray="4 5" />
+
+  <!-- pêndulo na posição de reação -->
+  <line x1="320" y1="40" x2="454" y2="152" stroke="#1c1a17" stroke-width="3" />
+  <circle cx="454" cy="152" r="17" fill="#f7ecdd" stroke="#b45309" stroke-width="2" />
+  <circle cx="320" cy="40" r="5" fill="#1c1a17" />
+
+  <!-- sombra na posição oposta -->
+  <line x1="320" y1="40" x2="186" y2="152" stroke="#5c564e" stroke-width="2" stroke-dasharray="6 5" opacity="0.6" />
+  <circle cx="186" cy="152" r="17" fill="none" stroke="#5c564e" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <g class="rot">
+    <text x="320" y="26" text-anchor="middle">o pêndulo político</text>
+    <text x="186" y="192" text-anchor="middle">excesso de um</text>
+    <text x="186" y="208" text-anchor="middle">interesse</text>
+    <text x="454" y="192" text-anchor="middle">reação — pode reparar</text>
+    <text x="454" y="208" text-anchor="middle">o excesso ou criar outro</text>
+  </g>
+
+  <text x="320" y="246" text-anchor="middle" class="aviso">A alternância, por si só, não é autocorreção — exige mecanismos de reconhecimento, contestação e negociação.</text>
+
+  <style>
+    .rot text { font: 12.5px system-ui, sans-serif; fill: #1c1a17; }
+    .aviso { font: italic 12px system-ui, sans-serif; fill: #b45309; }
+  </style>
+</svg>

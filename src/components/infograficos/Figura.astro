@@ -1,0 +1,11 @@
+---
+interface Props {
+  legenda: string;
+}
+const { legenda } = Astro.props;
+---
+
+<figure class="figura">
+  <slot />
+  <figcaption set:html={legenda} />
+</figure>
