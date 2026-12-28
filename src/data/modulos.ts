@@ -35,7 +35,7 @@ export const modulos: Modulo[] = [
     slug: "pensamento-critico-analise-historica",
     titulo: "Pensamento Crítico e Análise Histórica",
     resumo:
-      "Aprender a investigar sociedades como sistemas históricos e institucionais: distinguir fatos, interpretações e cenários, identificar mecanismos de deterioração e avaliar alternativas que preservem a capacidade de reconstrução coletiva.",
+      "Ensina a investigar sociedades como sistemas históricos: separar fatos de interpretações e avaliar caminhos que preservem a capacidade de reconstrução coletiva.",
     estado: "em-preparacao",
   },
 ];

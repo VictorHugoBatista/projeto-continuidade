@@ -47,12 +47,35 @@ gh pr create --base main
 - Antes de abrir o PR, rode `npm run build` localmente e conserte o que
   quebrar. PR com build quebrado não se abre.
 
+## Revisão automática do PR
+
+Todo PR criado nesta sessão é revisado pelo próprio agente antes de ficar
+aguardando o Victor — nunca se entrega um PR que o agente sabe com defeito.
+
+- Revise `gh pr diff` arquivo por arquivo e o resultado dos checks.
+- Confira: arquivos fora do escopo, links e âncoras afetados pelas mudanças,
+  corpo do PR condizente com o diff e build local passando.
+- Publique o resultado como comentário no PR: o que foi revisado, o que está
+  bom e o que merece atenção do Victor.
+- Problema achado nessa revisão se conserta no mesmo PR antes de qualquer
+  aviso — inclusive problemas introduzidos pelo próprio PR.
+
+## O texto integral não se edita
+
+Os arquivos `src/pages/modulos/*/integral.md` são transcrição do material
+original e funcionam como registro de referência do projeto. Nenhum agente
+altera, reformata ou "melhora" esse texto — nem para humanizar, nem para
+corrigir digitação ou pontuação. Correção nele só quando o Victor pedir
+explicitamente; nesse caso, o PR cita o trecho alterado. A revisão da
+humanizer-pt-br se aplica à camada didática, nunca ao integral.
+
 ## Regra editorial: humanização obrigatória
 
 Todo **novo conteúdo de prosa** do projeto passa pela skill
 `humanizer-pt-br` antes de entrar em PR. Aplicam-se a módulos didáticos
-(`src/data/*.ts`), textos integrais (`integral.md`), legendas de infográfico,
-perguntas de estudo, textos do hub e descrições de PR que expliquem conteúdo.
+(`src/data/*.ts`), legendas de infográfico, perguntas de estudo, textos do
+hub, README e descrições de PR que expliquem conteúdo. O texto integral fica
+de fora por regra própria (seção acima).
 
 Como usar: a skill está instalada em `~/.claude/skills/humanizer-pt-br`
 (fonte: https://github.com/mackswendhell/humanizer-pt-br). Peça ao agente:
