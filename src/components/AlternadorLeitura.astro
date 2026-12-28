@@ -1,0 +1,43 @@
+---
+/**
+ * Alternância entre as duas camadas de leitura de um módulo,
+ * com link opcional para o PDF original.
+ */
+interface Props {
+  slug: string;
+  ativo: "didatico" | "integral";
+  /** URL do PDF original do módulo, quando existir */
+  pdf?: string;
+}
+
+const { slug, ativo, pdf } = Astro.props;
+---
+
+<div class="altor-bloco">
+  <div class="altor-didatico" role="navigation" aria-label="Camada de leitura">
+    <a href={`/modulos/${slug}/`} aria-current={ativo === "didatico" ? "page" : undefined}>Modo didático</a>
+    <a href={`/modulos/${slug}/integral/`} aria-current={ativo === "integral" ? "page" : undefined}>Texto integral</a>
+  </div>
+  {pdf && <a class="altor-pdf" href={pdf} download>Baixar o PDF original ↓</a>}
+</div>
+
+<style>
+  .altor-bloco {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+  }
+  .altor-bloco :global(.altor-didatico) { margin: 0; }
+  .altor-pdf {
+    font: 0.85rem var(--sans);
+    text-decoration: none;
+    color: var(--tinta-fraca);
+    border: 1px solid var(--linha);
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    background: #fff;
+  }
+  .altor-pdf:hover { border-color: var(--ambar); color: var(--ambar); }
+</style>

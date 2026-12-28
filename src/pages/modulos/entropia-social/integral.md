@@ -1,6 +1,7 @@
 ---
 layout: ../../../layouts/ModuloIntegral.astro
 modulo: entropia-social
+pdf: /pdf/Entropia_Social_Nucleo_Teorico_Terceira_Revisao_Ajustado.pdf
 ---
 
 # Entropia Social

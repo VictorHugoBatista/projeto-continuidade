@@ -1,6 +1,7 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import Figura from "../../../components/infograficos/Figura.astro";
+import AlternadorLeitura from "../../../components/AlternadorLeitura.astro";
 import { marked } from "marked";
 import { modulo } from "../../../data/entropia-social";
 import TensaoIndividuoColetivo from "../../../components/infograficos/TensaoIndividuoColetivo.astro";
@@ -34,10 +35,7 @@ const integralUrl = `/modulos/${modulo.slug}/integral/`;
     <p class="kicker">Módulo {modulo.numero} · {modulo.versao}</p>
     <h1>{modulo.titulo}</h1>
     <p class="sub">{modulo.subtitulo}</p>
-    <div class="altor-didatico" role="navigation" aria-label="Camada de leitura">
-      <a href={`/modulos/${modulo.slug}/`} aria-current="page">Modo didático</a>
-      <a href={integralUrl}>Texto integral</a>
-    </div>
+    <AlternadorLeitura slug={modulo.slug} ativo="didatico" pdf={modulo.pdf} />
     <p class="sub">{modulo.resumo}</p>
   </section>
 

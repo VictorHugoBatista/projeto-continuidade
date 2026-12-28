@@ -36,6 +36,8 @@ export const modulo = {
   titulo: "Entropia Social",
   subtitulo: "A inevitabilidade do desequilíbrio humano",
   versao: "Núcleo teórico — terceira revisão conceitual · Dezembro de 2026",
+  /** PDF original do material, servido em /pdf/ */
+  pdf: "/pdf/Entropia_Social_Nucleo_Teorico_Terceira_Revisao_Ajustado.pdf",
   resumo:
     "Por que o que depende de cooperação, confiança e conhecimento precisa de manutenção — e o que acontece quando ela falta.",
   perguntaGuia:
