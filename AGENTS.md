@@ -70,6 +70,7 @@ de 35, o texto volta para nova revisão antes de ir a PR.
 
 ## Estado da proteção técnica
 
-A proteção de branch da `main` ainda não está ativa no GitHub (plano
-gratuito em repositório privado — ver decisão pendente). **Esta regra vale
-mesmo sem bloqueio técnico no servidor**: é contratual, não decorativa.
+O repositório é público e a proteção da `main` está ativada no GitHub: push
+direto é bloqueado (inclusive para administradores) e o merge exige o check
+de build, que roda em todo PR. A regra acima continua valendo como contrato,
+agora com bloqueio técnico de fato.

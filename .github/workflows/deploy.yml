@@ -6,6 +6,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -41,6 +42,8 @@ jobs:
 
   deploy:
     needs: build
+    # Só publica a partir da main; em PRs, o workflow serve de checagem de build.
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
