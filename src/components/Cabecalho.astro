@@ -1,0 +1,13 @@
+---
+const { secao } = Astro.props;
+---
+
+<header class="site-cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="/">Projeto <span>Continuidade</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="/" aria-current={secao === "inicio" ? "page" : undefined}>Início</a>
+      <a href="/modulos/entropia-social/" aria-current={secao?.startsWith("modulos") ? "page" : undefined}>Módulos</a>
+    </nav>
+  </div>
+</header>

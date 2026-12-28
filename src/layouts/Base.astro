@@ -1,0 +1,32 @@
+---
+import "../styles/global.css";
+import Cabecalho from "../components/Cabecalho.astro";
+import Rodape from "../components/Rodape.astro";
+
+interface Props {
+  titulo: string;
+  descricao?: string;
+  /** Caminho relativo para aria-current no menu */
+  secao?: string;
+}
+
+const { titulo, descricao, secao } = Astro.props;
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo} — Projeto Continuidade</title>
+    <meta name="description" content={descricao ?? "Estudos históricos e futurológicos sobre continuidade civilizatória"} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <Cabecalho secao={secao} />
+    <main class="conteudo">
+      <slot />
+    </main>
+    <Rodape />
+  </body>
+</html>

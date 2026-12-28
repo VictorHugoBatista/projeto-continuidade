@@ -1,0 +1,325 @@
+/* Projeto Continuidade — identidade editorial
+   Paleta: papel (#faf8f5), tinta (#1c1a17), teal (continuidade),
+   âmbar queimado (entropia/deterioração). */
+
+:root {
+  --papel: #faf8f5;
+  --papel-2: #f1ede6;
+  --tinta: #1c1a17;
+  --tinta-fraca: #5c564e;
+  --linha: #ddd6cb;
+  --teal: #0f766e;
+  --teal-suave: #e3f0ee;
+  --ambar: #b45309;
+  --ambar-suave: #f7ecdd;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --medida: 68ch;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--serif);
+  font-size: 1.075rem;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  line-height: 1.25;
+  margin: 0 0 0.5em;
+  text-wrap: balance;
+}
+
+a { color: var(--teal); text-underline-offset: 3px; }
+a:hover { color: var(--tinta); }
+
+p { max-width: var(--medida); }
+
+.conteudo {
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Cabeçalho do site ---------- */
+.site-cabecalho {
+  border-bottom: 1px solid var(--linha);
+  background: var(--papel);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.site-cabecalho .conteudo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+  flex-wrap: wrap;
+}
+.marca {
+  font-family: var(--serif);
+  font-weight: bold;
+  font-size: 1.15rem;
+  text-decoration: none;
+  color: var(--tinta);
+}
+.marca span { color: var(--teal); }
+.site-cabecalho nav {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  display: flex;
+  gap: 1.25rem;
+}
+.site-cabecalho nav a { text-decoration: none; color: var(--tinta-fraca); }
+.site-cabecalho nav a[aria-current="page"] { color: var(--teal); font-weight: 600; }
+
+/* ---------- Rodapé ---------- */
+.site-rodape {
+  border-top: 1px solid var(--linha);
+  margin-top: 4rem;
+  background: var(--papel-2);
+}
+.site-rodape .conteudo {
+  padding: 2rem 1.25rem 2.5rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--tinta-fraca);
+}
+.site-rodape blockquote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--tinta);
+  margin: 0 0 1rem;
+  max-width: var(--medida);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 3.5rem 0 2.5rem;
+}
+.hero .kicker {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ambar);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 2.9rem);
+  margin-bottom: 0.4em;
+}
+.hero .sub {
+  font-size: 1.2rem;
+  color: var(--tinta-fraca);
+  max-width: 46rem;
+}
+
+/* ---------- Cards de módulo ---------- */
+.grade-modulos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1.25rem;
+  margin: 2.5rem 0;
+}
+.card-modulo {
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  background: #fff;
+  padding: 1.4rem 1.4rem 1.2rem;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.card-modulo:hover { border-color: var(--teal); transform: translateY(-2px); }
+.card-modulo .numero {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  font-weight: 700;
+}
+.card-modulo h3 { margin: 0; font-size: 1.25rem; }
+.card-modulo p { margin: 0; font-size: 0.95rem; color: var(--tinta-fraca); font-family: var(--sans); }
+.card-modulo .estado {
+  margin-top: 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--tinta-fraca);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.card-modulo.em-preparacao { opacity: 0.65; border-style: dashed; }
+.card-modulo.em-preparacao:hover { transform: none; }
+
+/* ---------- Alternância didático / integral ---------- */
+.altor-didatico {
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  background: var(--papel-2);
+  display: inline-flex;
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  overflow: hidden;
+  margin: 1.5rem 0;
+}
+.altor-didatico a {
+  padding: 0.45rem 1.1rem;
+  text-decoration: none;
+  color: var(--tinta-fraca);
+}
+.altor-didatico a[aria-current="page"] {
+  background: var(--teal);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ---------- Módulo didático ---------- */
+.bloco-conceito {
+  margin: 3rem 0;
+  scroll-margin-top: 5rem;
+}
+.bloco-conceito > h2 {
+  font-size: 1.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--teal);
+  display: inline-block;
+  margin-bottom: 0.75em;
+}
+.bloco-conceito .definicao {
+  border-left: 3px solid var(--teal);
+  background: var(--teal-suave);
+  padding: 0.8rem 1.1rem;
+  font-size: 0.98rem;
+  margin: 1rem 0 1.4rem;
+  max-width: var(--medida);
+}
+.bloco-conceito .definicao strong { color: var(--teal); }
+
+.citacao-destaque {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  border-left: 3px solid var(--ambar);
+  padding: 0.4rem 0 0.4rem 1.2rem;
+  margin: 2rem 0;
+  max-width: var(--medida);
+  color: var(--tinta);
+}
+
+.link-integral {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-top: 0.75rem;
+}
+
+/* ---------- Infográficos ---------- */
+.figura {
+  margin: 2rem 0;
+  padding: 1.5rem 1rem;
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  background: #fff;
+  overflow-x: auto;
+}
+.figura svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.figura figcaption {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--tinta-fraca);
+  text-align: center;
+  margin-top: 0.9rem;
+  max-width: var(--medida);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Glossário / perguntas ---------- */
+.glossario {
+  background: var(--papel-2);
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  padding: 1.5rem 1.6rem;
+  margin: 3rem 0;
+}
+.glossario h2 { font-size: 1.4rem; }
+.glossario dt {
+  font-weight: bold;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+.glossario dd { margin: 0.15rem 0 0; font-size: 0.98rem; color: var(--tinta-fraca); }
+.glossario .nota { font-size: 0.85rem; font-family: var(--sans); color: var(--tinta-fraca); margin-top: 1rem; }
+
+.perguntas {
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0 0.5rem 1.4rem;
+  margin: 3rem 0;
+}
+.perguntas h2 { font-size: 1.4rem; }
+.perguntas ol { padding-left: 1.2rem; max-width: var(--medida); }
+.perguntas li { margin-bottom: 0.6rem; }
+
+.ponte {
+  background: var(--ambar-suave);
+  border: 1px solid #e5c9a4;
+  border-radius: 10px;
+  padding: 1.3rem 1.6rem;
+  margin: 3rem 0;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+.ponte strong { color: var(--ambar); }
+
+/* ---------- Texto integral ---------- */
+.integral h2 {
+  font-size: 1.55rem;
+  margin-top: 2.8em;
+  scroll-margin-top: 5rem;
+}
+.integral h3 {
+  font-size: 1.2rem;
+  margin-top: 2em;
+  color: var(--tinta);
+}
+.integral p { text-align: justify; hyphens: auto; }
+.integral ul, .integral ol { max-width: var(--medida); }
+.integral li { margin-bottom: 0.5rem; }
+.integral blockquote {
+  border-left: 3px solid var(--ambar);
+  margin: 1.5rem 0;
+  padding: 0.3rem 0 0.3rem 1.2rem;
+  font-style: italic;
+  color: var(--tinta-fraca);
+}
+.metadados-modulo {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--tinta-fraca);
+  margin: 1rem 0 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--linha);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 640px) {
+  body { font-size: 1rem; }
+  .hero { padding: 2.25rem 0 1.5rem; }
+  .site-cabecalho .conteudo { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+}
