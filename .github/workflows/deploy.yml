@@ -24,8 +24,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Instalar, construir e publicar artefato
-        uses: withastro/action@v3
+      # O runner vem com Node 20; o Astro 7 exige Node >= 22.23.4.
+      - name: Instalar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependências
+        run: npm ci
+      - name: Construir o site
+        run: npm run build
+      - name: Publicar artefato para o Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/
 
   deploy:
     needs: build
