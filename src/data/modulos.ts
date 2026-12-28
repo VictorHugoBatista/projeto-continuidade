@@ -32,10 +32,10 @@ export const modulos: Modulo[] = [
   },
   {
     numero: 2,
-    slug: "fundamentacao-e-casos",
-    titulo: "Cadernos de fundamentação e estudos de caso",
+    slug: "pensamento-critico-analise-historica",
+    titulo: "Pensamento Crítico e Análise Histórica",
     resumo:
-      "Testar as hipóteses do módulo 1 com sociologia, história, economia institucional, ciência política, teoria dos sistemas e estudos de risco.",
+      "Aprender a investigar sociedades como sistemas históricos e institucionais: distinguir fatos, interpretações e cenários, identificar mecanismos de deterioração e avaliar alternativas que preservem a capacidade de reconstrução coletiva.",
     estado: "em-preparacao",
   },
 ];
