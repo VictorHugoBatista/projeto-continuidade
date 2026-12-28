@@ -263,14 +263,14 @@ a:hover { color: var(--tinta); }
 .glossario dd { margin: 0.15rem 0 0; font-size: 0.98rem; color: var(--tinta-fraca); }
 .glossario .nota { font-size: 0.85rem; font-family: var(--sans); color: var(--tinta-fraca); margin-top: 1rem; }
 
-.perguntas {
+.bloco-destaque {
   border-left: 3px solid var(--teal);
   padding: 0.5rem 0 0.5rem 1.4rem;
   margin: 3rem 0;
 }
-.perguntas h2 { font-size: 1.4rem; }
-.perguntas ol { padding-left: 1.2rem; }
-.perguntas li { margin-bottom: 0.6rem; }
+.bloco-destaque h2 { font-size: 1.4rem; }
+.bloco-destaque ol { padding-left: 1.2rem; }
+.bloco-destaque li { margin-bottom: 0.6rem; }
 
 .ponte {
   background: var(--ambar-suave);

@@ -34,7 +34,7 @@ const integralUrl = caminho(`/modulos/${modulo.slug}/integral/`);
 <Base titulo={`${modulo.titulo} — Módulo ${modulo.numero}`} descricao={modulo.resumo} secao="modulos">
   <CabecalhoModulo slug={modulo.slug} ativo="didatico" />
 
-  <section class="perguntas" id="pergunta-guia">
+  <section class="bloco-destaque" id="pergunta-guia">
     <h2>Pergunta-guia do módulo</h2>
     <p><em>{modulo.perguntaGuia}</em></p>
     <p class="link-integral">
@@ -49,6 +49,9 @@ const integralUrl = caminho(`/modulos/${modulo.slug}/integral/`);
       <div set:html={md(c.sintese)} />
       {c.graficos?.map((g) => {
         const Componente = infograficos[g.componente];
+        if (!Componente) {
+          throw new Error(`Infográfico "${g.componente}" não registrado no mapa de componentes desta página`);
+        }
         return (
           <Figura legenda={g.legenda}>
             <Componente />
@@ -83,7 +86,7 @@ const integralUrl = caminho(`/modulos/${modulo.slug}/integral/`);
     <p class="nota">Definições provisórias, marcadas como tais pelo próprio texto: servem para orientar a investigação e serão refinadas quando o projeto avançar para indicadores e estudos comparativos.</p>
   </section>
 
-  <section class="perguntas" id="para-pensar">
+  <section class="bloco-destaque" id="para-pensar">
     <h2>Perguntas para pensar</h2>
     <ol>
       {modulo.perguntas.map((q) => <li>{q}</li>)}
