@@ -1,4 +1,6 @@
 ---
+import { caminho } from "../lib/caminhos";
+
 /**
  * Alternância entre as duas camadas de leitura de um módulo,
  * com link opcional para o PDF original.
@@ -15,10 +17,10 @@ const { slug, ativo, pdf } = Astro.props;
 
 <div class="altor-bloco">
   <div class="altor-didatico" role="navigation" aria-label="Camada de leitura">
-    <a href={`/modulos/${slug}/`} aria-current={ativo === "didatico" ? "page" : undefined}>Modo didático</a>
-    <a href={`/modulos/${slug}/integral/`} aria-current={ativo === "integral" ? "page" : undefined}>Texto integral</a>
+    <a href={caminho(`/modulos/${slug}/`)} aria-current={ativo === "didatico" ? "page" : undefined}>Modo didático</a>
+    <a href={caminho(`/modulos/${slug}/integral/`)} aria-current={ativo === "integral" ? "page" : undefined}>Texto integral</a>
   </div>
-  {pdf && <a class="altor-pdf" href={pdf} download>Baixar o PDF original ↓</a>}
+  {pdf && <a class="altor-pdf" href={caminho(pdf)} download>Baixar o PDF original ↓</a>}
 </div>
 
 <style>

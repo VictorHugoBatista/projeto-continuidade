@@ -1,4 +1,5 @@
 ---
+import pkg from "../../package.json";
 ---
 
 <footer class="site-rodape">
@@ -13,5 +14,14 @@
       civilizatória. Material em construção; o texto de cada módulo permanece
       sujeito à contestação que recomenda.
     </p>
+    <p class="versao">v{pkg.version}</p>
   </div>
 </footer>
+
+<style>
+  .versao {
+    font-size: 0.8rem;
+    margin-top: 0.4rem;
+    color: var(--tinta-fraca);
+  }
+</style>

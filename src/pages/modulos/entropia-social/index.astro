@@ -4,6 +4,7 @@ import Figura from "../../../components/infograficos/Figura.astro";
 import CabecalhoModulo from "../../../components/CabecalhoModulo.astro";
 import { marked } from "marked";
 import { modulo } from "../../../data/entropia-social";
+import { caminho } from "../../../lib/caminhos";
 import TensaoIndividuoColetivo from "../../../components/infograficos/TensaoIndividuoColetivo.astro";
 import CicloDeterioracao from "../../../components/infograficos/CicloDeterioracao.astro";
 import CicloVirtuoso from "../../../components/infograficos/CicloVirtuoso.astro";
@@ -27,7 +28,7 @@ const infograficos: Record<string, any> = {
 };
 
 const md = (texto: string) => marked.parse(texto, { async: false }) as string;
-const integralUrl = `/modulos/${modulo.slug}/integral/`;
+const integralUrl = caminho(`/modulos/${modulo.slug}/integral/`);
 ---
 
 <Base titulo={`${modulo.titulo} — Módulo ${modulo.numero}`} descricao={modulo.resumo} secao="modulos">
