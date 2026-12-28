@@ -47,6 +47,19 @@ gh pr create --base main
 - Antes de abrir o PR, rode `npm run build` localmente e conserte o que
   quebrar. PR com build quebrado não se abre.
 
+## Revisão automática do PR
+
+Todo PR criado nesta sessão é revisado pelo próprio agente antes de ficar
+aguardando o Victor — nunca se entrega um PR que o agente sabe com defeito.
+
+- Revise `gh pr diff` arquivo por arquivo e o resultado dos checks.
+- Confira: arquivos fora do escopo, links e âncoras afetados pelas mudanças,
+  corpo do PR condizente com o diff e build local passando.
+- Publique o resultado como comentário no PR: o que foi revisado, o que está
+  bom e o que merece atenção do Victor.
+- Problema achado nessa revisão se conserta no mesmo PR antes de qualquer
+  aviso — inclusive problemas introduzidos pelo próprio PR.
+
 ## O texto integral não se edita
 
 Os arquivos `src/pages/modulos/*/integral.md` são transcrição do material
