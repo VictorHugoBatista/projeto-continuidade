@@ -38,8 +38,6 @@ h1, h2, h3, h4 {
 a { color: var(--teal); text-underline-offset: 3px; }
 a:hover { color: var(--tinta); }
 
-p { max-width: var(--medida); }
-
 .conteudo {
   max-width: 54rem;
   margin: 0 auto;
@@ -205,7 +203,6 @@ p { max-width: var(--medida); }
   padding: 0.8rem 1.1rem;
   font-size: 0.98rem;
   margin: 1rem 0 1.4rem;
-  max-width: var(--medida);
 }
 .bloco-conceito .definicao strong { color: var(--teal); }
 
@@ -217,7 +214,6 @@ p { max-width: var(--medida); }
   border-left: 3px solid var(--ambar);
   padding: 0.4rem 0 0.4rem 1.2rem;
   margin: 2rem 0;
-  max-width: var(--medida);
   color: var(--tinta);
 }
 
@@ -273,7 +269,7 @@ p { max-width: var(--medida); }
   margin: 3rem 0;
 }
 .perguntas h2 { font-size: 1.4rem; }
-.perguntas ol { padding-left: 1.2rem; max-width: var(--medida); }
+.perguntas ol { padding-left: 1.2rem; }
 .perguntas li { margin-bottom: 0.6rem; }
 
 .ponte {
