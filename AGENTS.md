@@ -41,6 +41,27 @@ gh pr create --base main
 - Antes de abrir o PR, rode `npm run build` localmente e conserte o que
   quebrar. PR com build quebrado não se abre.
 
+## Regra editorial: humanização obrigatória
+
+Todo **novo conteúdo de prosa** do projeto passa pela skill
+`humanizer-pt-br` antes de entrar em PR. Aplicam-se a módulos didáticos
+(`src/data/*.ts`), textos integrais (`integral.md`), legendas de infográfico,
+perguntas de estudo, textos do hub e descrições de PR que expliquem conteúdo.
+
+Como usar: a skill está instalada em `~/.claude/skills/humanizer-pt-br`
+(fonte: https://github.com/mackswendhell/humanizer-pt-br). Peça ao agente:
+"Use a skill humanizer-pt-br para revisar este texto" ou gatilhos como
+"humanizar texto" / "remover IA". O agente deve carregar a skill, aplicar os
+25 padrões de escrita de IA (vocabulário típico, paralelismo negativo, regra
+dos três, travessões em excesso, ganchos dramáticos, conclusões genéricas) e
+reportar o que mudou no PR.
+
+Escopo: o gate vale para prosa publicada no site. Código, CSS, SVGs e
+mensagens operacionais triviais (merge, rebase) não precisam passar por ela.
+
+Critério de saída: a skill pontua o texto em cinco dimensões (0–50). Abaixo
+de 35, o texto volta para nova revisão antes de ir a PR.
+
 ## Estado da proteção técnica
 
 A proteção de branch da `main` ainda não está ativa no GitHub (plano
