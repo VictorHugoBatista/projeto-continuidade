@@ -93,7 +93,7 @@ export const modulo = {
             "O ciclo espelhado: o mesmo princípio de retroalimentação que aprofunda a deterioração pode sustentar a recuperação.",
         },
       ],
-      detalhes: `A desigualdade aparece aqui de um ângulo menos óbvio: não é apenas diferença de renda, mas **distribuição desigual da dependência** em relação às instituições. Quem consegue substituir serviços coletivos por alternativas privadas fica menos motivado a sustentá-los — quem depende deles fica exposto quando eles se deterioram.`,
+      detalhes: `A desigualdade aparece aqui de um ângulo menos óbvio: além da diferença de renda, ela cria **dependência desigual** das instituições. Quem consegue substituir serviços coletivos por alternativas privadas fica menos motivado a sustentá-los; quem depende deles fica exposto quando eles se deterioram.`,
       refIntegral: "2-como-a-deterioração-se-acumula",
     },
     {
@@ -130,7 +130,7 @@ export const modulo = {
             "A analogia da árvore para pensar o que é transitório e o que sustenta a continuidade. O texto declara seu limite: sociedades não são organismos com vontade única — grupos distintos podem discordar legitimamente sobre quais raízes preservar e quais galhos cortar.",
         },
       ],
-      detalhes: `Uma sociedade não é resiliente apenas porque suas estruturas centrais sobrevivem — **se essa sobrevivência depende do abandono de parcelas da população**. A continuidade digna protege pessoas, direitos e condições materiais de vida, não apenas edifícios institucionais ou a permanência de um regime.`,
+      detalhes: `Estruturas centrais podem sobreviver enquanto parcelas da população ficam para trás — sobreviver assim não é resiliência. A continuidade digna protege primeiro pessoas, direitos e condições materiais de vida; edifícios institucionais e a permanência de um regime vêm depois.`,
       refIntegral: "3-manutenção-correção-e-transformação",
     },
     {
@@ -243,5 +243,5 @@ A polarização se torna especialmente perigosa quando transforma divergência f
 
   limites: `Este módulo é uma base de trabalho, não uma teoria fechada. A analogia orgânica pode sugerir unidade excessiva onde existem grupos em conflito; a ideia de deterioração pode ficar circular se qualquer mudança indesejada for tratada como prova de entropia social. As definições são **provisórias** e ainda não respondem como medir confiança, legitimidade ou continuidade — isso exige indicadores observáveis e comparações históricas. Também restam contraexemplos a estudar: crises que fortalecem instituições, adaptações sem colapso, estruturas que persistem com manutenção limitada. A própria teoria deve permanecer sujeita à contestação que recomenda.`,
 
-  ponte: `O desenvolvimento seguinte confronta estas hipóteses com sociologia, história, economia institucional, ciência política, teoria dos sistemas e estudos de risco — nos **cadernos de fundamentação e estudos de caso**, que serão o próximo módulo do projeto.`,
+  ponte: `O módulo 2, **Pensamento Crítico e Análise Histórica**, leva estas hipóteses para o método: investigar sociedades como sistemas históricos, distinguir fatos de interpretações e testar as teses deste módulo contra estudos de caso.`,
 };
