@@ -299,7 +299,9 @@ p { max-width: var(--medida); }
   color: var(--tinta);
 }
 .integral p { text-align: justify; hyphens: auto; }
-.integral ul, .integral ol { max-width: var(--medida); }
+.integral p, .integral ul, .integral ol, .integral li {
+  max-width: none;
+}
 .integral li { margin-bottom: 0.5rem; }
 .integral blockquote {
   border-left: 3px solid var(--ambar);
