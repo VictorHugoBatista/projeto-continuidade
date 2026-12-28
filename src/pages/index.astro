@@ -1,0 +1,50 @@
+---
+import Base from "../layouts/Base.astro";
+import { modulos, projeto } from "../data/modulos";
+---
+
+<Base titulo="Início" descricao={projeto.tagline} secao="inicio">
+  <section class="hero">
+    <p class="kicker">{projeto.tagline}</p>
+    <h1>{projeto.nome}</h1>
+    <p class="sub" set:html={projeto.proposta} />
+  </section>
+
+  <section id="modulos">
+    <h2 style="font-size:1.4rem;">Módulos</h2>
+    <div class="grade-modulos">
+      {modulos.map((m) =>
+        m.estado === "publicado" ? (
+          <a class="card-modulo" href={`/modulos/${m.slug}/`}>
+            <span class="numero">Módulo {m.numero}</span>
+            <h3>{m.titulo}</h3>
+            <p>{m.resumo}</p>
+            <span class="estado">Disponível — leitura didática e texto integral</span>
+          </a>
+        ) : (
+          <div class="card-modulo em-preparacao">
+            <span class="numero">Módulo {m.numero}</span>
+            <h3>{m.titulo}</h3>
+            <p>{m.resumo}</p>
+            <span class="estado">Em preparação</span>
+          </div>
+        )
+      )}
+    </div>
+  </section>
+
+  <section class="perguntas" id="sobre">
+    <h2>Sobre o formato</h2>
+    <p>
+      Cada módulo tem duas camadas de leitura: o <strong>modo didático</strong>,
+      que organiza conceitos, gráficos e glossário na ordem de dependência entre
+      as ideias, e o <strong>texto integral</strong>, fiel à versão completa do
+      material. O texto integral nunca é substituído pela síntese — as duas
+      camadas são complementares.
+    </p>
+    <p>
+      O projeto é acumulativo: os módulos novos acrescentam conteúdo, e os
+      anteriores continuam disponíveis e citáveis pelo mesmo endereço.
+    </p>
+  </section>
+</Base>

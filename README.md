@@ -1,0 +1,64 @@
+# Projeto Continuidade
+
+**Estudos históricos e futurológicos sobre continuidade civilizatória.**
+
+Site estático de material didático em módulos. Cada módulo tem duas camadas de
+leitura:
+
+- **Modo didático** — conceitos na ordem de dependência, infográficos,
+  glossário, perguntas de estudo e a pergunta-guia do módulo.
+- **Texto integral** — a versão completa e fiel do material original.
+
+A camada didática não substitui o texto integral: as duas são complementares e
+compartilham a mesma fonte (o módulo didático aponta, com âncoras, para cada
+parte do integral).
+
+## Como rodar
+
+```bash
+npm install
+npm run dev      # servidor de desenvolvimento em localhost:4321
+npm run build    # gera o site estático em dist/
+npm run preview  # serve a versão gerada
+```
+
+## Como acrescentar um módulo
+
+1. Crie a pasta `src/pages/modulos/<slug>/` copiando o padrão de um módulo
+   existente, com dois arquivos:
+   - `integral.md` — texto integral, com frontmatter `layout` e `modulo`.
+   - `index.astro` — camada didática, montada a partir de um arquivo de dados.
+2. Crie `src/data/<slug>.ts` com o conteúdo didático (conceitos, gráficos,
+   glossário, perguntas, princípios, ponte para o próximo módulo).
+3. Registre o módulo em `src/data/modulos.ts` — o hub (página inicial) lê
+   essa lista e nada mais precisa mudar.
+
+As âncoras de "ver no texto integral" dependem dos `id` gerados por
+slugificação nos títulos do `integral.md`; após o primeiro build, confira os
+`href` gerados contra os `id` reais (`grep -o '<h2 id="[^"]*"' dist/...`).
+
+## Onde vive cada coisa
+
+```
+src/
+├── data/
+│   ├── modulos.ts            registro de módulos + identidade do projeto
+│   └── entropia-social.ts    conteúdo didático do módulo 1
+├── layouts/                  Base (site), ModuloIntegral (texto completo)
+├── components/
+│   ├── Cabecalho.astro / Rodape.astro
+│   └── infograficos/         Figura + 8 gráficos em SVG/CSS revisáveis
+├── pages/
+│   ├── index.astro           hub do projeto
+│   └── modulos/entropia-social/
+│       ├── index.astro       modo didático do módulo 1
+│       └── integral.md       texto integral do módulo 1
+└── styles/global.css         identidade visual (paleta, tipografia, blocos)
+```
+
+## Estado
+
+- Módulo 1 — *Entropia Social* (terceira revisão conceitual, Dezembro de 2026):
+  **publicado** como protótipo; o conteúdo é provisório e será substituído
+  pela versão definitiva quando esta existir.
+- Módulo 2 — *Cadernos de fundamentação e estudos de caso*: slot reservado no hub.
