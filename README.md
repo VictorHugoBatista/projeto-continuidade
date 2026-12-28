@@ -70,3 +70,17 @@ Contribuição de conteúdo segue `AGENTS.md`: branch, PR e aprovação. Todo
 conteúdo novo de prosa passa pela skill
 [humanizer-pt-br](https://github.com/mackswendhell/humanizer-pt-br)
 antes do PR, que remove padrões de escrita de IA do texto em português.
+
+## Sobre a autoria
+
+O texto do projeto foi escrito com a ajuda de IA (GPT). Os conceitos e a
+filosofia são de Victor Hugo Batista; a IA participou da redação e da revisão
+de forma, sob decisão dele sobre o que entra e o que sai. Cada módulo declara
+a versão do material de que deriva.
+
+## Licenças
+
+- **Código do site** (componentes, estilos, scripts, workflow): [MIT](LICENSE).
+- **Conteúdo dos módulos** (textos, infográficos, material didático):
+  [CC BY-SA 4.0](LICENSE-CONTENT.md) — compartilhar e adaptar com atribuição
+  ao projeto, mantendo a mesma licença nos derivados.
