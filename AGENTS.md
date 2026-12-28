@@ -16,6 +16,12 @@ semelhantes) trabalhando no Projeto Continuidade.
   própria e não reabra o assunto a cada mensagem.
 - Nada de `push --force`, reescrita de histórico compartilhado ou exclusão de
   branches remotas sem pedido explícito.
+- **Alteração pedida na mesma sessão entra no mesmo PR.** Se já existe um PR
+  aberto originado desta sessão e o Victor pedir uma mudança sem indicar
+  outro destino, faça a alteração na branch do PR, faça push e atualize o PR
+  — não abra PR novo. Só crie PR separado quando ele pedir explicitamente,
+  quando a sessão não tiver PR aberto ou quando o assunto claramente não
+  pertencer ao PR existente (aí proponha o PR novo antes de criar).
 
 Por quê: a `main` publica o site automaticamente (deploy do GitHub Pages a
 cada push) e é o registro histórico do material. Direto nela, não há revisão.
