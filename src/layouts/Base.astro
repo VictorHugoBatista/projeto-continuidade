@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import Cabecalho from "../components/Cabecalho.astro";
 import Rodape from "../components/Rodape.astro";
+import { caminho } from "../lib/caminhos";
 
 interface Props {
   titulo: string;
@@ -20,7 +21,7 @@ const { titulo, descricao, secao } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{titulo} — Projeto Continuidade</title>
     <meta name="description" content={descricao ?? "Estudos históricos e futurológicos sobre continuidade civilizatória"} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={caminho("/favicon.svg")} type="image/svg+xml" />
   </head>
   <body>
     <Cabecalho secao={secao} />

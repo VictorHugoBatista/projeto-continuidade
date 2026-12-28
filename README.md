@@ -61,4 +61,12 @@ src/
 - Módulo 1 — *Entropia Social* (terceira revisão conceitual, Dezembro de 2026):
   **publicado** como protótipo; o conteúdo é provisório e será substituído
   pela versão definitiva quando esta existir.
-- Módulo 2 — *Cadernos de fundamentação e estudos de caso*: slot reservado no hub.
+- Módulo 2 — *Pensamento Crítico e Análise Histórica*: plano preliminar;
+  slot reservado no hub.
+
+## Fluxo editorial
+
+Contribuição de conteúdo segue `AGENTS.md`: branch, PR e aprovação. Todo
+conteúdo novo de prosa passa pela skill
+[humanizer-pt-br](https://github.com/mackswendhell/humanizer-pt-br)
+antes do PR, que remove padrões de escrita de IA do texto em português.

@@ -1,0 +1,75 @@
+# AGENTS.md — Regras para agentes de IA neste repositório
+
+Instruções obrigatórias para qualquer agente (Codex, Claude, Copilot e
+semelhantes) trabalhando no Projeto Continuidade.
+
+## Regra principal: nada vai para a `main` diretamente
+
+- **Nunca faça push direto na `main`.** Nenhum commit, nenhum merge local.
+- Toda alteração nasce em uma **branch própria**, criada a partir da `main`
+  atualizada, com nome descritivo em inglês kebab-case e prefixo por tipo:
+  `feature/`, `fix/` ou `chore/`.
+- Abra sempre um **pull request** para a `main` (`gh pr create`) com descrição
+  do que muda, o que foi verificado e o que o humano precisa conferir.
+- **Espere a aprovação do Victor antes de qualquer merge.** Se o PR não foi
+  aprovado, ele continua aberto — não insista, não faça merge por conta
+  própria e não reabra o assunto a cada mensagem.
+- Nada de `push --force`, reescrita de histórico compartilhado ou exclusão de
+  branches remotas sem pedido explícito.
+- **Alteração pedida na mesma sessão entra no mesmo PR.** Se já existe um PR
+  aberto originado desta sessão e o Victor pedir uma mudança sem indicar
+  outro destino, faça a alteração na branch do PR, faça push e atualize o PR
+  — não abra PR novo. Só crie PR separado quando ele pedir explicitamente,
+  quando a sessão não tiver PR aberto ou quando o assunto claramente não
+  pertencer ao PR existente (aí proponha o PR novo antes de criar).
+
+Por quê: a `main` publica o site automaticamente (deploy do GitHub Pages a
+cada push) e é o registro histórico do material. Direto nela, não há revisão.
+
+## Fluxo padrão
+
+```bash
+git checkout main && git pull
+git checkout -b feature/nome-da-alteracao
+# ... trabalho, commits pequenos e descritivos ...
+git push -u origin feature/nome-da-alteracao
+gh pr create --base main
+# pare aqui. O Victor revisa e aprova; o merge é feito após a aprovação dele.
+```
+
+## Conteúdo deste projeto
+
+- O texto dos módulos é material didático em revisão: alterações no conteúdo
+  (`src/data/*.ts`, `src/pages/modulos/*/integral.md`) são **alterações de
+  conteúdo**, precisam de revisão do Victor sempre.
+- Infográficos e texto integral vivem em código versionado; não substitua
+  conteúdo existente por novo sem explicitar a mudança no PR.
+- Antes de abrir o PR, rode `npm run build` localmente e conserte o que
+  quebrar. PR com build quebrado não se abre.
+
+## Regra editorial: humanização obrigatória
+
+Todo **novo conteúdo de prosa** do projeto passa pela skill
+`humanizer-pt-br` antes de entrar em PR. Aplicam-se a módulos didáticos
+(`src/data/*.ts`), textos integrais (`integral.md`), legendas de infográfico,
+perguntas de estudo, textos do hub e descrições de PR que expliquem conteúdo.
+
+Como usar: a skill está instalada em `~/.claude/skills/humanizer-pt-br`
+(fonte: https://github.com/mackswendhell/humanizer-pt-br). Peça ao agente:
+"Use a skill humanizer-pt-br para revisar este texto" ou gatilhos como
+"humanizar texto" / "remover IA". O agente deve carregar a skill, aplicar os
+25 padrões de escrita de IA (vocabulário típico, paralelismo negativo, regra
+dos três, travessões em excesso, ganchos dramáticos, conclusões genéricas) e
+reportar o que mudou no PR.
+
+Escopo: o gate vale para prosa publicada no site. Código, CSS, SVGs e
+mensagens operacionais triviais (merge, rebase) não precisam passar por ela.
+
+Critério de saída: a skill pontua o texto em cinco dimensões (0–50). Abaixo
+de 35, o texto volta para nova revisão antes de ir a PR.
+
+## Estado da proteção técnica
+
+A proteção de branch da `main` ainda não está ativa no GitHub (plano
+gratuito em repositório privado — ver decisão pendente). **Esta regra vale
+mesmo sem bloqueio técnico no servidor**: é contratual, não decorativa.

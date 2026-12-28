@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import { modulos, projeto } from "../data/modulos";
+import { caminho } from "../lib/caminhos";
 ---
 
 <Base titulo="Início" descricao={projeto.tagline} secao="inicio">
@@ -15,7 +16,7 @@ import { modulos, projeto } from "../data/modulos";
     <div class="grade-modulos">
       {modulos.map((m) =>
         m.estado === "publicado" ? (
-          <a class="card-modulo" href={`/modulos/${m.slug}/`}>
+          <a class="card-modulo" href={caminho(`/modulos/${m.slug}/`)}>
             <span class="numero">Módulo {m.numero}</span>
             <h3>{m.titulo}</h3>
             <p>{m.resumo}</p>

@@ -1,13 +1,14 @@
 ---
 const { secao } = Astro.props;
+import { caminho } from "../lib/caminhos";
 ---
 
 <header class="site-cabecalho">
   <div class="conteudo">
-    <a class="marca" href="/">Projeto <span>Continuidade</span></a>
+    <a class="marca" href={caminho("/")}>Projeto <span>Continuidade</span></a>
     <nav aria-label="Navegação principal">
-      <a href="/" aria-current={secao === "inicio" ? "page" : undefined}>Início</a>
-      <a href="/modulos/entropia-social/" aria-current={secao?.startsWith("modulos") ? "page" : undefined}>Módulos</a>
+      <a href={caminho("/")} aria-current={secao === "inicio" ? "page" : undefined}>Início</a>
+      <a href={caminho("/modulos/entropia-social/")} aria-current={secao?.startsWith("modulos") ? "page" : undefined}>Módulos</a>
     </nav>
   </div>
 </header>
