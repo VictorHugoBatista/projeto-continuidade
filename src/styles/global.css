@@ -109,9 +109,9 @@ a:hover { color: var(--tinta); }
 }
 .hero-logo {
   display: block;
-  width: 96px;
-  height: 96px;
-  margin-bottom: 1.1rem;
+  width: 140px;
+  height: 140px;
+  margin-bottom: 0.75rem;
 }
 .hero .kicker {
   font-family: var(--sans);
