@@ -9,9 +9,50 @@ import { caminho } from "../lib/caminhos";
       <img src={caminho("/logo-simples.png")} alt="" width="28" height="28" />
       Projeto <span>Continuidade</span>
     </a>
-    <nav aria-label="Navegação principal">
+    <button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+      <span class="traco"></span>
+      <span class="traco"></span>
+      <span class="traco"></span>
+    </button>
+    <nav id="menu-principal" aria-label="Navegação principal">
       <a href={caminho("/#topo")} aria-current={secao === "inicio" ? "page" : undefined}>Início</a>
       <a href={caminho("/#modulos")}>Módulos</a>
     </nav>
   </div>
 </header>
+
+<script>
+  const botao = document.querySelector<HTMLButtonElement>(".botao-menu");
+  const menu = document.getElementById("menu-principal");
+
+  if (botao && menu) {
+    const alternar = (abrir: boolean) => {
+      botao.setAttribute("aria-expanded", String(abrir));
+      botao.setAttribute(
+        "aria-label",
+        abrir ? "Fechar menu de navegação" : "Abrir menu de navegação",
+      );
+      menu.classList.toggle("aberto", abrir);
+    };
+
+    botao.addEventListener("click", () =>
+      alternar(botao.getAttribute("aria-expanded") !== "true"),
+    );
+    // escolher um destino fecha o menu
+    menu.querySelectorAll("a").forEach((link) =>
+      link.addEventListener("click", () => alternar(false)),
+    );
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") alternar(false);
+    });
+  }
+</script>
+
+<!-- sem JavaScript: o menu fica visível, empilhado, como antes -->
+<noscript>
+  <style>
+    .botao-menu { display: none !important; }
+    .site-cabecalho nav { display: flex !important; }
+    .site-cabecalho .conteudo { flex-direction: column !important; align-items: flex-start !important; }
+  </style>
+</noscript>

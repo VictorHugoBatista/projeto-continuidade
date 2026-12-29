@@ -91,6 +91,31 @@ a:hover { color: var(--tinta); }
 .site-cabecalho nav a { text-decoration: none; color: var(--tinta-fraca); }
 .site-cabecalho nav a[aria-current="page"] { color: var(--teal); font-weight: 600; }
 
+/* botão do menu mobile: invisível no desktop, vira hamburger no mobile */
+.botao-menu {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  align-items: stretch;
+  background: none;
+  border: 1px solid var(--linha);
+  border-radius: 6px;
+  padding: 0.55rem 0.6rem;
+  cursor: pointer;
+}
+.botao-menu .traco {
+  display: block;
+  height: 2px;
+  width: 20px;
+  border-radius: 2px;
+  background: var(--tinta);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+/* aberto, os três traços viram um X */
+.botao-menu[aria-expanded="true"] .traco:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.botao-menu[aria-expanded="true"] .traco:nth-child(2) { opacity: 0; }
+.botao-menu[aria-expanded="true"] .traco:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
 /* ---------- Rodapé ---------- */
 .site-rodape {
   border-top: 1px solid var(--linha);
@@ -338,5 +363,27 @@ a:hover { color: var(--tinta); }
 @media (max-width: 640px) {
   body { font-size: 1rem; }
   .hero { padding: 2.25rem 0 1.5rem; }
-  .site-cabecalho .conteudo { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+  .botao-menu { display: flex; }
+  .site-cabecalho .conteudo {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+  }
+  .site-cabecalho nav {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    order: 3;
+    border-top: 1px solid var(--linha);
+  }
+  .site-cabecalho nav.aberto { display: flex; }
+  .site-cabecalho nav a {
+    padding: 0.7rem 0.25rem;
+    border-bottom: 1px solid var(--linha);
+    font-size: 1rem;
+  }
+  .site-cabecalho nav a:last-child { border-bottom: none; }
 }
