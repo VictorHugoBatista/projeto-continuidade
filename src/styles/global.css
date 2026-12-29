@@ -67,7 +67,11 @@ a:hover { color: var(--tinta); }
   font-size: 1.15rem;
   text-decoration: none;
   color: var(--tinta);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
 }
+.marca img { flex: none; }
 .marca span { color: var(--teal); }
 .site-cabecalho nav {
   font-family: var(--sans);
