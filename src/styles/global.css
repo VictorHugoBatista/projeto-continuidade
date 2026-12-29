@@ -372,6 +372,7 @@ a:hover { color: var(--tinta); }
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 0.4rem 1rem;
+    padding-bottom: 0.4rem;
   }
   .site-cabecalho nav {
     display: flex;
