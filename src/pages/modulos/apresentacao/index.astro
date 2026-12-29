@@ -1,0 +1,71 @@
+---
+import Base from "../../../layouts/Base.astro";
+import CabecalhoModulo from "../../../components/CabecalhoModulo.astro";
+import { marked } from "marked";
+import { modulo } from "../../../data/apresentacao";
+import { caminho } from "../../../lib/caminhos";
+
+const md = (texto: string) => marked.parse(texto, { async: false }) as string;
+const integralUrl = caminho(`/modulos/${modulo.slug}/integral/`);
+---
+
+<Base titulo={`${modulo.titulo} — Módulo ${modulo.numero}`} descricao={modulo.resumo} secao="modulos">
+  <CabecalhoModulo slug={modulo.slug} ativo="didatico" />
+
+  <section class="bloco-destaque" id="pergunta-guia">
+    <h2>Pergunta-guia do módulo</h2>
+    <p><em>{modulo.perguntaGuia}</em></p>
+    <p class="link-integral">
+      <a href={integralUrl}>Abrir o texto integral deste módulo →</a>
+    </p>
+  </section>
+
+  {modulo.conceitos.map((c) => (
+    <section class="bloco-conceito" id={c.id}>
+      <h2>{c.titulo}</h2>
+      {c.definicao && <div class="definicao" set:html={md(c.definicao)} />}
+      <div set:html={md(c.sintese)} />
+      {c.citacao && <blockquote class="citacao-destaque">“{c.citacao}”</blockquote>}
+      {c.detalhes && <div set:html={md(c.detalhes)} />}
+      <p class="link-integral">
+        <a href={`${integralUrl}#${c.refIntegral}`}>Ver esta parte no texto integral →</a>
+      </p>
+    </section>
+  ))}
+
+  <section class="bloco-conceito" id="principios">
+    <h2>Princípios fundamentais</h2>
+    <ul>
+      {modulo.principios.map((p) => <li set:html={md(p)} />)}
+    </ul>
+  </section>
+
+  <section class="glossario" id="glossario">
+    <h2>Glossário — definições de trabalho</h2>
+    <dl>
+      {modulo.glossario.map((g) => (
+        <div>
+          <dt>{g.termo}</dt>
+          <dd>{g.definicao}</dd>
+        </div>
+      ))}
+    </dl>
+    <p class="nota">Definições provisórias: servem para orientar a leitura dos módulos e serão refinadas quando o projeto avançar para indicadores e estudos comparativos.</p>
+  </section>
+
+  <section class="bloco-destaque" id="para-pensar">
+    <h2>Perguntas para pensar</h2>
+    <ol>
+      {modulo.perguntas.map((q) => <li>{q}</li>)}
+    </ol>
+  </section>
+
+  <section class="bloco-conceito" id="limites">
+    <h2>Limites e questões em aberto</h2>
+    <div set:html={md(modulo.limites)} />
+  </section>
+
+  <aside class="ponte" id="proximo">
+    <strong>Próximo módulo:</strong> <span set:html={md(modulo.ponte)} />
+  </aside>
+</Base>
