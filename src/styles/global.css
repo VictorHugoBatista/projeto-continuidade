@@ -26,6 +26,8 @@ html {
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .botao-menu .traco,
+  .site-cabecalho nav { transition: none; }
 }
 
 body {
@@ -372,18 +374,36 @@ a:hover { color: var(--tinta); }
     gap: 0.4rem 1rem;
   }
   .site-cabecalho nav {
-    display: none;
+    display: flex;
     flex-direction: column;
     gap: 0;
     width: 100%;
     order: 3;
-    border-top: 1px solid var(--linha);
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    border-top: 1px solid transparent;
+    transition: max-height 0.28s ease, opacity 0.2s ease, transform 0.25s ease,
+      border-color 0.2s ease, visibility 0s linear 0.3s;
   }
-  .site-cabecalho nav.aberto { display: flex; }
+  .site-cabecalho nav.aberto {
+    max-height: 12rem;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    border-top-color: var(--linha);
+    transition: max-height 0.28s ease, opacity 0.25s ease 0.05s,
+      transform 0.25s ease, border-color 0.2s ease, visibility 0s;
+  }
   .site-cabecalho nav a {
     padding: 0.7rem 0.25rem;
     border-bottom: 1px solid var(--linha);
     font-size: 1rem;
   }
-  .site-cabecalho nav a:last-child { border-bottom: none; }
+  .site-cabecalho nav a:last-child {
+    border-bottom: none;
+    padding-bottom: 0.3rem;
+  }
 }
