@@ -21,7 +21,11 @@ const { titulo, descricao, secao } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{titulo} — Projeto Continuidade</title>
     <meta name="description" content={descricao ?? "Estudos históricos e futurológicos sobre continuidade civilizatória"} />
-    <link rel="icon" href={caminho("/favicon.svg")} type="image/svg+xml" />
+    <link rel="icon" href={caminho("/favicon.png")} type="image/png" />
+    <meta property="og:title" content={`${titulo} — Projeto Continuidade`} />
+    <meta property="og:description" content={descricao ?? "Estudos históricos e futurológicos sobre continuidade civilizatória"} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={caminho("/og-banner.png")} />
   </head>
   <body>
     <Cabecalho secao={secao} />
