@@ -54,7 +54,7 @@ a:hover { color: var(--tinta); }
 }
 .site-cabecalho .conteudo {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   padding-top: 0.9rem;
