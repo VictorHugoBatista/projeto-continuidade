@@ -16,12 +16,15 @@ semelhantes) trabalhando no Projeto Continuidade.
   própria e não reabra o assunto a cada mensagem.
 - Nada de `push --force`, reescrita de histórico compartilhado ou exclusão de
   branches remotas sem pedido explícito.
-- **Alteração pedida na mesma sessão entra no mesmo PR.** Se já existe um PR
-  aberto originado desta sessão e o Victor pedir uma mudança sem indicar
-  outro destino, faça a alteração na branch do PR, faça push e atualize o PR
-  — não abra PR novo. Só crie PR separado quando ele pedir explicitamente,
-  quando a sessão não tiver PR aberto ou quando o assunto claramente não
-  pertencer ao PR existente (aí proponha o PR novo antes de criar).
+- **Um PR aberto por sessão. Toda mudança nova entra nele.** Se já existe um
+  PR aberto originado desta sessão, é proibido abrir outro: antes de qualquer
+  `gh pr create`, verifique os PRs abertos (`gh pr list --state open`) e, se
+  houver um desta sessão, troque para a branch dele e adicione os commits lá,
+  com push e descrição atualizada. Abra PR separado **somente** quando o
+  Victor pedir explicitamente ou quando o assunto claramente não pertencer ao
+  PR existente — e nesse caso proponha o PR novo antes de criar. Isso vale
+  inclusive para mudanças de assuntos diferentes pedidas em sequência: a
+  regra é consolidar no PR aberto, não fragmentar a fila de revisão dele.
 
 Por quê: a `main` publica o site automaticamente (deploy do GitHub Pages a
 cada push) e é o registro histórico do material. Direto nela, não há revisão.
@@ -29,6 +32,8 @@ cada push) e é o registro histórico do material. Direto nela, não há revisã
 ## Fluxo padrão
 
 ```bash
+# antes de criar PR novo: se já houver PR aberto desta sessão, use a branch dele
+gh pr list --state open
 git checkout main && git pull
 git checkout -b feature/nome-da-alteracao
 # ... trabalho, commits pequenos e descritivos ...
