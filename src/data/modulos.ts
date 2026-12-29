@@ -65,7 +65,8 @@ export const projeto = {
 import { modulo as entropiaSocial } from "./entropia-social";
 import { modulo as apresentacao } from "./apresentacao";
 
-export const dadosModulo: Record<string, typeof entropiaSocial> = {
+/** União dos formatos dos módulos registrados — consumidores usam só os campos comuns. */
+export const dadosModulo: Record<string, typeof entropiaSocial | typeof apresentacao> = {
   "entropia-social": entropiaSocial,
   apresentacao: apresentacao,
 };
