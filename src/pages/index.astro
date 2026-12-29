@@ -6,6 +6,7 @@ import { caminho } from "../lib/caminhos";
 
 <Base titulo="Início" descricao={projeto.tagline} secao="inicio">
   <section class="hero">
+    <img class="hero-logo" src={caminho("/logo.png")} alt="" width="96" height="96" />
     <p class="kicker">{projeto.tagline}</p>
     <h1>{projeto.nome}</h1>
     <p class="sub" set:html={projeto.proposta} />
