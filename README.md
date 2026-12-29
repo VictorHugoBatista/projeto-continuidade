@@ -1,5 +1,9 @@
 # Projeto Continuidade
 
+<p align="center">
+  <img src="public/logo.png" alt="Marca do Projeto Continuidade: lupa sobre um globo" width="180" />
+</p>
+
 **Estudos históricos e futurológicos sobre continuidade civilizatória.**
 
 Site estático de material didático em módulos. Cada módulo tem duas camadas de
