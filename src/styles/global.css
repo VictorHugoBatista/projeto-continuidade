@@ -19,6 +19,15 @@
 
 * { box-sizing: border-box; }
 
+/* navegação por âncora desliza até a seção; quem prefere menos movimento
+   fica com o salto direto */
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
 body {
   margin: 0;
   background: var(--papel);
