@@ -22,6 +22,16 @@ export interface Modulo {
 
 export const modulos: Modulo[] = [
   {
+    numero: 0,
+    slug: "apresentacao",
+    titulo: "Apresentação Geral",
+    subtitulo:
+      "Compreender o passado. Interpretar o presente. Preservar a capacidade de construir o futuro.",
+    resumo:
+      "O que é o projeto, por que continuidade importa, o que queremos preservar e como pretendemos fazer isso.",
+    estado: "publicado",
+  },
+  {
     numero: 1,
     slug: "entropia-social",
     titulo: "Entropia Social",
@@ -53,7 +63,9 @@ export const projeto = {
  * Ao criar um módulo novo, registre-o aqui também.
  */
 import { modulo as entropiaSocial } from "./entropia-social";
+import { modulo as apresentacao } from "./apresentacao";
 
 export const dadosModulo: Record<string, typeof entropiaSocial> = {
   "entropia-social": entropiaSocial,
+  apresentacao: apresentacao,
 };
