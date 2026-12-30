@@ -93,13 +93,13 @@ Leia, nesta ordem, o que existir:
 2. `README.md` (objetivos, estado, fluxo editorial, autoria).
 3. `LICENSE-CONTENT.md` e `LICENSE` (o que cada licença cobre).
 4. `src/data/modulos.ts` (identidade do projeto, lista de módulos, estados).
-5. Documentos conceituais oficiais: procure o **Núcleo Teórico** e demais
-   documentos de referência conceitual no repositório e nos caminhos que o
-   Victor já indicou em sessões anteriores. Se não encontrar, **pergunte ao
-   Victor onde estão antes de avaliar a dimensão A** — avaliar fidelidade
-   conceitual sem conhecer os documentos de referência produz um veredito
-   sem fundamento. Se ele não fornecer, avalie com o que existe e declare a
-   limitação na seção 11 do relatório.
+5. Documentos conceituais oficiais: os **Núcleos Teóricos** de cada módulo
+   vivem em `public/pdf/` (ex.: `Entropia_Social_Nucleo_Teorico_Terceira_Revisao_Ajustado.pdf`,
+   `Projeto_Continuidade_Apresentacao_Geral_Revisado.pdf`). São o nível 2 da
+   hierarquia — **todo texto publicado é comparado com o núcleo do seu
+   módulo, sempre**. Módulo sem núcleo correspondente é registrado como
+   limitação na seção 11. Os núcleos em si só são auditados quando o Victor
+   pedir: eles são a referência aprovada, não a implementação.
 6. Estrutura atual: `src/data/*.ts`, `src/pages/modulos/*/` (camada didática e
    `integral.md`), `src/components/`, `src/layouts/`, `src/styles/`.
 
@@ -109,7 +109,8 @@ Ordene as fontes conforme esta hierarquia e resolva conflitos de leitura em
 favor do nível mais alto:
 
 1. Princípios e premissas fundamentais do projeto.
-2. Documentos conceituais oficialmente aprovados.
+2. Documentos conceituais oficialmente aprovados — os Núcleos Teóricos em
+   `public/pdf/`.
 3. Definições e objetivos dos módulos.
 4. Documentação editorial e técnica (README, AGENTS.md).
 5. Implementação atual.

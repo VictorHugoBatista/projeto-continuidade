@@ -8,8 +8,12 @@ ocorrência legítima fora da lista entra normalmente.
 
 Avaliar:
 
-- fidelidade às hipóteses e premissas fundamentais do projeto (núcleo teórico e
-  documentos conceituais aprovados);
+- fidelidade às hipóteses e premissas fundamentais do projeto — todo texto
+  publicado (integral e camada didática) é confrontado com o Núcleo Teórico
+  do seu módulo em `public/pdf/`, sempre;
+- os Núcleos Teóricos em si são analisados somente quando o Victor pedir: eles
+  são a referência aprovada, e a auditoria padrão os usa como régua, não como
+  alvo;
 - coerência com os valores do Continuidade e com a identidade declarada em
   `src/data/modulos.ts` (proposta, tagline, subtítulos);
 - preservação do equilíbrio entre manutenção, transformação e reconstrução —
@@ -36,9 +40,12 @@ Não conta como problema:
   diferentes;
 - tom opinativo sinalizado como opinião pelo próprio texto.
 
-Evidências típicas: trecho da camada didática contra trecho do integral;
-comparação entre `src/data/*.ts` de módulos diferentes; histórico da evolução
-de um termo (ex.: mudanças de vocabulário entre revisões conceituais).
+Evidências típicas: trecho do Núcleo Teórico (`public/pdf/`) contra o trecho
+correspondente do integral e da camada didática — a comparação com o núcleo
+é obrigatória e vem antes das demais; trecho da camada didática contra trecho
+do integral; comparação entre `src/data/*.ts` de módulos diferentes; histórico
+da evolução de um termo (ex.: mudanças de vocabulário entre revisões
+conceituais).
 
 ## B. Qualidade editorial e argumentativa
 
