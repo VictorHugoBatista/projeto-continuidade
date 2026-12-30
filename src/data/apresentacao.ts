@@ -30,7 +30,7 @@ export const modulo = {
   /** PDF original do material, servido em /pdf/ */
   pdf: "/pdf/Projeto_Continuidade_Apresentacao_Geral_Revisado.pdf",
   resumo:
-    "O que é o projeto, por que continuidade importa, o que queremos preservar e como pretendemos fazer isso.",
+    "O que é o projeto, por que continuidade importa, o que queremos preservar e como enfrentar crises sem perder a capacidade de construir o futuro.",
   perguntaGuia:
     "Como garantir que as transformações do presente não destruam as condições necessárias para construir o futuro?",
 
