@@ -65,6 +65,6 @@ Nossa responsabilidade não é preservar tudo o que recebemos, nem destruir indi
 
 Não podemos garantir um futuro perfeito. Podemos, entretanto, trabalhar para que a humanidade não perca a capacidade de construí-lo.
 
-> Não queremos prever o próximo grande desastre. Queremos desenvolver a capacidade de reconhecer os caminhos que levam até ele e, quando possível, escolher outros caminhos.
+> Não queremos prever a próxima grande crise. Queremos desenvolver a capacidade de reconhecer os caminhos que levam até ela e, quando possível, escolher outros caminhos.
 >
 > Não queremos preservar o mundo como ele é. Queremos preservar a capacidade humana de transformá-lo e construir algo melhor.

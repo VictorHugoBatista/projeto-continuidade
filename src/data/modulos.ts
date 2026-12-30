@@ -28,7 +28,7 @@ export const modulos: Modulo[] = [
     subtitulo:
       "Compreender o passado. Interpretar o presente. Preservar a capacidade de construir o futuro.",
     resumo:
-      "O que é o projeto, por que continuidade importa, o que queremos preservar e como pretendemos fazer isso.",
+      "O que é o projeto, por que continuidade importa, o que queremos preservar e como enfrentar crises sem perder a capacidade de construir o futuro.",
     estado: "publicado",
   },
   {
