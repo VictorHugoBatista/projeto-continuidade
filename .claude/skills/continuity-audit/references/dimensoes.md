@@ -4,6 +4,12 @@ Cada dimensão lista o que avaliar, o que **não** conta como problema e as
 evidências típicas a coletar. Use os checklists como piso, não como teto:
 ocorrência legítima fora da lista entra normalmente.
 
+Nota para recortes de alvo sem prosa (dados, código, workflow): as dimensões
+B e C avaliam apenas o que o alvo declara em texto; se não houver prosa,
+registre "nada a aplicar" em vez de forçar ocorrências. A dimensão A aplica-se
+pelo confronto com o nível imediatamente acima da hierarquia, e a escolha
+fica declarada na seção 11 do relatório.
+
 ## A. Integridade conceitual
 
 Avaliar:

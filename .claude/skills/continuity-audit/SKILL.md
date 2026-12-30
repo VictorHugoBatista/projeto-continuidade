@@ -79,6 +79,16 @@ padrão e declare a escolha no relatório.
   dimensão A do módulo 1"). As demais dimensões ficam de fora e o relatório
   indica isso.
 
+Em modo Recorte, a Fase 0 encolhe para caber no alvo: leia o que o enquadra
+(AGENTS.md, README, os níveis da hierarquia acima do alvo e, se houver, o
+núcleo do módulo envolvido) e pule o resto — não releia em sequência algo que
+já é o próprio alvo. Quando o alvo não é texto de módulo (registro de dados,
+componente, layout, workflow), ele não tem núcleo correspondente: confronte-o
+com o nível imediatamente acima da hierarquia e declare essa escolha na
+seção 11. Nos checklists, as dimensões B e C avaliam apenas o que o alvo
+declara em prosa; sem prosa no alvo, "nada a registrar" é a seção inteira —
+não force ocorrências para preencher dimensão.
+
 Nenhum modo presume que o histórico Git representa todo o processo de
 desenvolvimento. O que não está no histórico é uma limitação a declarar, não
 um fato a inferir.
@@ -96,8 +106,8 @@ Leia, nesta ordem, o que existir:
 5. Documentos conceituais oficiais: os **Núcleos Teóricos** de cada módulo
    vivem em `public/pdf/` (ex.: `Entropia_Social_Nucleo_Teorico_Terceira_Revisao_Ajustado.pdf`,
    `Projeto_Continuidade_Apresentacao_Geral_Revisado.pdf`). São o nível 2 da
-   hierarquia — **todo texto publicado é comparado com o núcleo do seu
-   módulo, sempre**. Módulo sem núcleo correspondente é registrado como
+   hierarquia — **todo texto publicado de módulo é comparado com o núcleo do
+   seu módulo, sempre**. Módulo sem núcleo correspondente é registrado como
    limitação na seção 11. Os núcleos em si só são auditados quando o Victor
    pedir: eles são a referência aprovada, não a implementação.
 6. Estrutura atual: `src/data/*.ts`, `src/pages/modulos/*/` (camada didática e
